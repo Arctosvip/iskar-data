@@ -1,10 +1,624 @@
 {
- "generated_at": "2026-12-02T01:28:56.222647+03:00",
+ "generated_at": "2026-12-03T06:41:34.739820+03:00",
  "window_days": 4,
- "date_from": "2026-11-28",
- "date_to": "2026-12-02",
- "count": 39,
+ "date_from": "2026-11-29",
+ "date_to": "2026-12-03",
+ "count": 72,
  "items": [
+  {
+   "source": "TED",
+   "id": "ted-839298-2026",
+   "number": "839298-2026",
+   "title": "Mise en œuvre et suivi du prix littéraire des lycéens de la Région Île-de-France pour les années scolaires 2027/2028 à 2029/2030",
+   "customer": "Région Ile de France",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-03",
+   "deadline": "2026-12-23",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/839298-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-839656-2026",
+   "number": "839656-2026",
+   "title": "Informacja i promocja dla zadania pn. \"Poprawa bezpieczeństwa powodziowego przez modernizację obwałowań rzeki Wisły, Gostynki i Mlecznej na terenie powiatu bieruńsko-lędzińskiego oraz miasta Tychy\"",
+   "customer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-03",
+   "deadline": "2026-12-11",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/839656-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-839865-2026",
+   "number": "839865-2026",
+   "title": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
+   "customer": "ACI Sport S.p.a.",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 3500000.0,
+   "currency": "EUR",
+   "published": "2026-12-03",
+   "deadline": "2027-01-05",
+   "region": "ITA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/839865-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-840135-2026",
+   "number": "840135-2026",
+   "title": "Servicio para el desarrollo de las campañas de comercio y hostelería de Torrejón de Ardoz",
+   "customer": "Junta de Gobierno del Ayuntamiento de Torrejón de Ardoz",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-03",
+   "deadline": "2026-12-30",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/840135-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-840223-2026",
+   "number": "840223-2026",
+   "title": "Achiziționarea serviciilor necesare pentru elaborarea itemilor și testelor de alfabetizare funcțională, setarea standardelor de performanță, , în cadrul proiectului: „Mecanisme de intervenție pentru alfabetizare funcțională în învățământul preuniversitar - MIAF“, Cod SMIS: 335928, proiect finanțat prin programul Educație și Ocupare 2021-2027, Prioritatea 7",
+   "customer": "INSTITUTUL DE STIINTE ALE EDUCATIEI",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 2458600.0,
+   "currency": "RON",
+   "published": "2026-12-03",
+   "deadline": "2026-12-14",
+   "region": "ROU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/840223-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-840512-2026",
+   "number": "840512-2026",
+   "title": "Servicios de protocolo, acomodación, información, visitas guiadas y asistencia al público y a los organizadores, artistas, compañías y productoras en los eventos, exposiciones y actividades en cuya organización intervenga la Sociedad Regional de Educación, Cultura y Deporte, S.L",
+   "customer": "Consejo de Administración de la Sociedad Regional de Educación, Cultura y Deporte S.L.",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-03",
+   "deadline": "2026-12-18",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/840512-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-841040-2026",
+   "number": "841040-2026",
+   "title": "Servicio de organización, montaje, desmontaje y soporte técnico para la realización de los actos institucionales que el Departamento de Territorio, Vivienda y Transición Ecológica organiza en la sede y en el resto de espacios donde se lleven a cabo.",
+   "customer": "Departament de Territori, Habitatge i Transició Ecològica",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-03",
+   "deadline": "2027-01-11",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/841040-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-841283-2026",
+   "number": "841283-2026",
+   "title": "Zomerpicknick - Erasmus MC",
+   "customer": "Erasmus MC",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 265000.0,
+   "currency": "EUR",
+   "published": "2026-12-03",
+   "deadline": "2026-12-18",
+   "region": "NLD",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/841283-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-841327-2026",
+   "number": "841327-2026",
+   "title": "Ferias organizadas por la Diputación de León 2027. 2 Lotes",
+   "customer": "Junta de Gobierno de la Diputación Provincial de León",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": 1401400.0,
+   "currency": "EUR",
+   "published": "2026-12-03",
+   "deadline": "2027-01-04",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/841327-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-842280-2026",
+   "number": "842280-2026",
+   "title": "Prestations de conception, scénographie et organisation des Journées européennes du patrimoine de la Banque de France",
+   "customer": "BANQUE DE FRANCE -Direction des Achats",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-03",
+   "deadline": "2027-01-11",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/842280-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-842566-2026",
+   "number": "842566-2026",
+   "title": "Wykonanie modernizacji wystawy stałej Muzeum Historii Torunia w Domu Eskenów, projekt i wykonanie wystawy planszowej we współpracy z partnerem zagranicznym",
+   "customer": "Muzeum Okręgowe w Toruniu",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-03",
+   "deadline": "2026-12-14",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/842566-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-404-532",
+   "number": "404-532",
+   "title": "Закупка инвентаря для конференций (стойки) г. Сочи",
+   "customer": "ООО \"НОВАЯ РИВЬЕРА\"",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2026-12-10",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a23794-be39-7df4-bfda-802257e9b976",
+   "matched": [
+    "конференци(?!-?зал)"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-835365-2026",
+   "number": "835365-2026",
+   "title": "Accord cadre de prestations techniques évènementielles, mise à disposition de mobilier et prestations d'accueil",
+   "customer": "AEROPORTS DE PARIS",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": null,
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/835365-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-835498-2026",
+   "number": "835498-2026",
+   "title": "Produkce k zajištění preventivních zdravotních vyšetření",
+   "customer": "Zdravotní pojišťovna ministerstva vnitra České republiky",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 67580000.0,
+   "currency": "CZK",
+   "published": "2026-12-02",
+   "deadline": "2027-01-06",
+   "region": "CZE",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/835498-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-836078-2026",
+   "number": "836078-2026",
+   "title": "Nabava usluge organizacije događanja za potrebe NCC-HR projekta za 2027.",
+   "customer": "HRVATSKA AKADEMSKA I ISTRAŽIVAČKA MREŽA CARNet",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 85000.0,
+   "currency": "EUR",
+   "published": "2026-12-02",
+   "deadline": "2026-12-11",
+   "region": "HRV",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/836078-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-836187-2026",
+   "number": "836187-2026",
+   "title": "Servicio de apoyo para la organización de sesiones inspiradoras y de fomento de la innovación en el sector audiovisual dirigidas a los profesionales de la CCMA, SA.",
+   "customer": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2027-01-12",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/836187-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-836385-2026",
+   "number": "836385-2026",
+   "title": "Prestations de services en vue de l'organisation du Forum INVEST IN MARTINIQUE 2027",
+   "customer": "MARTINIQUE DÉVELOPPEMENT",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2027-01-06",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/836385-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-836704-2026",
+   "number": "836704-2026",
+   "title": "„Usługa organizacji i przeprowadzenia zagranicznego wyjazdu studyjnego do Japonii (Tokio) dla przedsiębiorców z województwa małopolskiego, działających w obszarze Regionalnej Inteligentnej Specjalizacji „Elektrotechnika i przemysł maszynowy”",
+   "customer": "Centrum Biznesu Małopolski Zachodniej sp. z o.o.",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2027-01-07",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/836704-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-836821-2026",
+   "number": "836821-2026",
+   "title": "More than Milk: European dairy traditions from Bulgaria to EU tables",
+   "customer": "NATIONAL SHEEP AND GOAT BREEDING ASSOCIATION",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 1629000.0,
+   "currency": "EUR",
+   "published": "2026-12-02",
+   "deadline": "2027-01-07",
+   "region": "BGR",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/836821-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-836932-2026",
+   "number": "836932-2026",
+   "title": "SEMINARŲ, KONFERENCIJŲ, MOKYMŲ IR KITŲ ŠVIEČIAMOJO IR MOKOMOJO POBŪDŽIO RENGINIŲ VEDIMO IR MODERAVIMO PASLAUGŲ ORGANIZAVIMAS",
+   "customer": "Jaunimo reikalų agentūra",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2027-01-06",
+   "region": "LTU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/836932-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-837325-2026",
+   "number": "837325-2026",
+   "title": "Médiatervezés-, és vásárlás",
+   "customer": "Óbudai Egyetem",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2027-01-08",
+   "region": "HUN",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/837325-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-837473-2026",
+   "number": "837473-2026",
+   "title": "Rfp Event Integrator and Strategic Co-Organising Partner",
+   "customer": "EIT Urban Mobility KIC LE",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": null,
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/837473-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-837536-2026",
+   "number": "837536-2026",
+   "title": "„Usługa organizacji i przeprowadzenia zagranicznego wyjazdu studyjnego do Japonii (Tokio) dla przedsiębiorców z województwa małopolskiego, działających w obszarze Regionalnej Inteligentnej Specjalizacji „Elektrotechnika i przemysł maszynowy”",
+   "customer": "Agencja Rozwoju Małopolski Zachodniej S.A.",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2027-01-07",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/837536-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-837631-2026",
+   "number": "837631-2026",
+   "title": "FOURNITURES ET PRESTATIONS DE SERVICES POUR L'ORGANISATION DE MIEL VERT 2027 - 2EME PROCEDURE",
+   "customer": "COMMUNE DU TAMPON",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2026-12-10",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/837631-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-837776-2026",
+   "number": "837776-2026",
+   "title": "Lagerungs- und Logistikleistungen für Veranstaltungen",
+   "customer": "Wohnservice Wien Ges.m.b.H.",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2027-01-12",
+   "region": "AUT",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/837776-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-838374-2026",
+   "number": "838374-2026",
+   "title": "Programmation et organisation de concerts et d'un festival de musiques actuelles pour la communauté d'agglomération Territoires vendômois",
+   "customer": "Communauté d'agglomération Territoires vendômois",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 2526110.0,
+   "currency": "EUR",
+   "published": "2026-12-02",
+   "deadline": null,
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/838374-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-838474-2026",
+   "number": "838474-2026",
+   "title": "Fourniture, montage, démontage et maintenance de structures pour le marché forain de la Ville du Kremlin-Bicêtre",
+   "customer": "Mairie du Kremlin-Bicêtre",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 1200000.0,
+   "currency": "EUR",
+   "published": "2026-12-02",
+   "deadline": "2027-01-04",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/838474-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-838564-2026",
+   "number": "838564-2026",
+   "title": "Servicio de dirección técnica, coordinación técnica y regiduría de las actividades realizadas en el Centro de Cultura Contemporánea de Barcelona (CCCB)",
+   "customer": "DIPUTACIÓN DE BARCELONA",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 858220.0,
+   "currency": "EUR",
+   "published": "2026-12-02",
+   "deadline": "2026-12-21",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/838564-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-838686-2026",
+   "number": "838686-2026",
+   "title": "Kompleksowa obsługa kampanii edukacyjno-informacyjnej promującej nabory na ławników sądów powszechnych w 2027 r.",
+   "customer": "Ministerstwo Sprawiedliwości",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2027-01-04",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/838686-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-838795-2026",
+   "number": "838795-2026",
+   "title": "Zawarcie umowy ramowej na kompleksową obsługę kreatywną oraz organizacyjną wydarzeń skierowanych do klientów Banku Gospodarstwa Krajowego",
+   "customer": "Bank Gospodarstwa Krajowego",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-02",
+   "deadline": "2026-12-14",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/838795-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-527964",
+   "number": "26110012527964",
+   "title": "Chinoz tumanida  “Qishloq xo’jaligi hodimlari” kuni munosabati bilan  tashkil etilayotgan bayram  tadbirni  o’tkazish ",
+   "customer": "Чиноз туман хокимяти",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 50000000.0,
+   "currency": "UZS",
+   "published": "2026-12-02",
+   "deadline": "2026-12-10",
+   "region": "Тошкент вилояти, Чиноз тумани",
+   "url": "https://etender.uzex.uz/lot/527964",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-528238",
+   "number": "26120012528238",
+   "title": "Yangi yil  bayrami munosabati bilan dekorativ bezash bo‘yicha xizmatlar ko‘rsatish  yuzasidan eng yaxshi takliflarni tanlash",
+   "customer": "\"XALQARO HAMKORLIK MARKAZI\" AJ",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 216612033.33,
+   "currency": "UZS",
+   "published": "2026-12-02",
+   "deadline": "2026-12-10",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/528238",
+   "matched": [
+    "bayram",
+    "yangi yil"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-527387",
+   "number": "26110012527387",
+   "title": "Наманган вилоятида ўтказиладиган Тадбирларни утказиш",
+   "customer": "Вилоят хокимлиги",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 223900000.0,
+   "currency": "UZS",
+   "published": "2026-12-02",
+   "deadline": "2026-12-10",
+   "region": "Наманган вилояти, Наманган",
+   "url": "https://etender.uzex.uz/lot/527387",
+   "matched": [
+    "тадбир"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-527384",
+   "number": "26110012527384",
+   "title": "Наманган вилоятида ўтказиладиган Тадбирларни утказиш",
+   "customer": "Вилоят хокимлиги",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 205800000.0,
+   "currency": "UZS",
+   "published": "2026-12-02",
+   "deadline": "2026-12-10",
+   "region": "Наманган вилояти, Наманган",
+   "url": "https://etender.uzex.uz/lot/527384",
+   "matched": [
+    "тадбир"
+   ]
+  },
   {
    "source": "Bidzaar",
    "id": "bdzr-398-610",
@@ -689,24 +1303,6 @@
    "url": "https://etender.uzex.uz/lot/527592",
    "matched": [
     "ko.rgazma"
-   ]
-  },
-  {
-   "source": "etender.uzex.uz",
-   "id": "uz-526458",
-   "number": "26110012526458",
-   "title": "Çirçiq şahar hokimining 2026-yil 30-oktabrdagi  415-10-150-F/26-sonli farmoyişiga asosan IIB xodimlari uchun tadbir harajatlari",
-   "customer": "Хакимият города Чирчика",
-   "procedure": "Тендер",
-   "status": "Приём заявок",
-   "price": 58000000.0,
-   "currency": "UZS",
-   "published": "2026-11-28",
-   "deadline": "2026-12-04",
-   "region": "Тошкент вилояти, Чирчиқ",
-   "url": "https://etender.uzex.uz/lot/526458",
-   "matched": [
-    "tadbir"
    ]
   }
  ]
