@@ -1,10 +1,250 @@
 {
- "generated_at": "2026-12-09T20:49:12.380486+03:00",
+ "generated_at": "2026-12-10T22:30:21.587323+03:00",
  "window_days": 4,
- "date_from": "2026-12-05",
- "date_to": "2026-12-09",
- "count": 53,
+ "date_from": "2026-12-06",
+ "date_to": "2026-12-10",
+ "count": 66,
  "items": [
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-407-811",
+   "number": "407-811",
+   "title": "Выбор застройщика для разработки дизайн-концепта, застройки выставочного стенда и оказание сопутствующих услуг для участия в выставке «Продэкспо 2027».",
+   "customer": "АО «ПРОГРЕСС»",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-10",
+   "deadline": "2026-12-18",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a26040-433e-7a09-aa17-76a83589eeb8",
+   "matched": [
+    "выставк",
+    "выставочн\\w* (стенд|экспозиц)"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-407-784",
+   "number": "407-784",
+   "title": "Закупка на оказание комплекса услуг по разработке дизайн-проекта, изготовлению и застройке выставочного стенда на Выставке «ПродЭкспо»",
+   "customer": "Руслакто",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-10",
+   "deadline": "2026-12-17",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2602a-a977-7c9a-9497-ae7cd5dc2775",
+   "matched": [
+    "выставк",
+    "стенд\\w* на выставк",
+    "выставочн\\w* (стенд|экспозиц)"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-407-479",
+   "number": "407-479",
+   "title": "Оказание услуг по подготовке и реализации типовых выставочных стендов на 2027 год",
+   "customer": "ООО \"А7-ТЕХНОЛОГИИ\"",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-10",
+   "deadline": "2026-12-18",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a25ee5-5675-7830-829f-a1d19ce99bf5",
+   "matched": [
+    "выставочн\\w* (стенд|экспозиц)"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-858455-2026",
+   "number": "858455-2026",
+   "title": "Servicio de promoción turística, cultural y polo de actividad económica del Principado de Asturias a través de su conectividad aérea directa con Irlanda",
+   "customer": "Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias S.A.U.",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-10",
+   "deadline": "2027-01-08",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/858455-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-858624-2026",
+   "number": "858624-2026",
+   "title": "Joint contract for courses and conference services - Norway",
+   "customer": "Departementenes sikkerhets- og serviceorganisasjon",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 1400000000.0,
+   "currency": "NOK",
+   "published": "2026-12-10",
+   "deadline": "2027-01-15",
+   "region": "NOR",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/858624-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-858701-2026",
+   "number": "858701-2026",
+   "title": "Ολοκληρωμένο πρόγραμμα τουριστικής προβολής ΠΑΜΘ",
+   "customer": "ΠΕΡΙΦΕΡΕΙΑ ΑΝΑΤΟΛΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ ΚΑΙ ΘΡΑΚΗΣ",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 3218200.0,
+   "currency": "EUR",
+   "published": "2026-12-10",
+   "deadline": "2027-01-20",
+   "region": "GRC",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/858701-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-528869",
+   "number": "26120012528869",
+   "title": "Bank rahbar xodimlarining ommaviy nutq va taqdimot ko‘nikmalarini rivojlantirish bo‘yicha o‘quv kursini tashkil etish va o‘tkazish.",
+   "customer": "\"O`ZBEKISTON SANOAT-QURILISH BANK\" ATB",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 75900000.0,
+   "currency": "UZS",
+   "published": "2026-12-10",
+   "deadline": "2026-12-16",
+   "region": "Шайхонтоҳур тумани",
+   "url": "https://etender.uzex.uz/lot/528869",
+   "matched": [
+    "taqdimot"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-529562",
+   "number": "26110012529562",
+   "title": "Байрам тадбирларини ташкиллаштириш учун ",
+   "customer": "O`zbekkonsert Davlat muassasi Farg`ona viloyat bo`limi",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 550000000.0,
+   "currency": "UZS",
+   "published": "2026-12-10",
+   "deadline": "2026-12-16",
+   "region": "Фарғона вилояти, Фарғона",
+   "url": "https://etender.uzex.uz/lot/529562",
+   "matched": [
+    "тадбир",
+    "байрам"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-529652",
+   "number": "26110012529652",
+   "title": "Bayram tadbiri 2026",
+   "customer": "Беруний туман Хокимлиги",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 109300000.0,
+   "currency": "UZS",
+   "published": "2026-12-10",
+   "deadline": "2026-12-16",
+   "region": "Қорақалпоғистон Республикаси, Беруний тумани",
+   "url": "https://etender.uzex.uz/lot/529652",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-529617",
+   "number": "26110012529617",
+   "title": "Çirçiq şahar hokimining 2026-yil 30-oktabrdagi  415-10-150-F/26-sonli farmoyişiga asosan IIB xodimlari uchun tadbir harajatlari",
+   "customer": "Хакимият города Чирчика",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 58000000.0,
+   "currency": "UZS",
+   "published": "2026-12-10",
+   "deadline": "2026-12-16",
+   "region": "Тошкент вилояти, Чирчиқ",
+   "url": "https://etender.uzex.uz/lot/529617",
+   "matched": [
+    "tadbir"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-529776",
+   "number": "26110012529776",
+   "title": "Yangi yil tadbirini yuqori saviyada o‘tkazish maqsadida Yangi yil archasini tayyorlash bilan bog‘liq xarajatlar uchun.",
+   "customer": "Кумкургон туман Ободонлаштириш бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 193896000.0,
+   "currency": "UZS",
+   "published": "2026-12-10",
+   "deadline": "2026-12-16",
+   "region": "Сурхандарё вилояти, Қумқўрғон тумани",
+   "url": "https://etender.uzex.uz/lot/529776",
+   "matched": [
+    "tadbir",
+    "yangi yil"
+   ]
+  },
+  {
+   "source": "etenders.ge",
+   "id": "etge-70144",
+   "number": "70144",
+   "title": " შპს თელმიკო კორპორატიული ქსელის ორგანიზებისთვის საჭირო მასალების შესყიდვა (683.26.00051)",
+   "customer": null,
+   "procedure": "Тендер",
+   "status": null,
+   "price": null,
+   "currency": "GEL",
+   "published": "2026-12-10",
+   "deadline": "2026-12-15",
+   "region": "Грузия",
+   "url": "https://etenders.ge/view/70144/შპს თელმიკო-კორპორატიული ქსელის ორგანიზებისთვის საჭირო მასალების შესყიდვა 6832600051",
+   "matched": [
+    "კორპორატიული"
+   ]
+  },
+  {
+   "source": "DevelopmentAid",
+   "id": "dvaid-1753649",
+   "number": "1753649",
+   "title": "provision of high quality event management 8 9 december 2026 in ashgabat turkmenistan including cate",
+   "customer": null,
+   "procedure": "Тендер донора",
+   "status": null,
+   "price": null,
+   "currency": null,
+   "published": "2026-12-10",
+   "deadline": null,
+   "region": "turkmen",
+   "url": "https://www.developmentaid.org/tenders/view/1753649/provision-of-high-quality-event-management-8-9-december-2026-in-ashgabat-turkmenistan-including-cate",
+   "matched": [
+    "\\bevent"
+   ]
+  },
   {
    "source": "Bidzaar",
    "id": "bdzr-406-989",
