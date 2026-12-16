@@ -1,10 +1,64 @@
 {
- "generated_at": "2026-12-16T03:13:35.806740+03:00",
+ "generated_at": "2026-12-16T18:17:21.964649+03:00",
  "window_days": 4,
  "date_from": "2026-12-12",
  "date_to": "2026-12-16",
- "count": 49,
+ "count": 63,
  "items": [
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-409-794",
+   "number": "409-794",
+   "title": "Весенний внутрикорпоративный проект 2027, онлайн-фестиваль",
+   "customer": "билайн",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-16",
+   "deadline": "2027-01-18",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a27f43-b107-75a5-9eb1-a4622dec8837",
+   "matched": [
+    "фестивал"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-409-579",
+   "number": "409-579",
+   "title": "BUY-91708 Застройка Спецпроект",
+   "customer": "OZON",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-16",
+   "deadline": "2026-12-28",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a27e21-2fd0-7a16-9b6e-40b6192f7ce9",
+   "matched": [
+    "спецпроект"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-409-489",
+   "number": "409-489",
+   "title": "Разработка концепции и организация мероприятия",
+   "customer": "КОМПАНИЯ ЛУИС+",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-16",
+   "deadline": "2026-12-24",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a27db9-7724-77a8-aac2-35019b30d053",
+   "matched": [
+    "(организац|проведени|подготовк|реализац|сопровождени|разработк)\\w*\\W+(\\w+\\W+){0,6}?мероприят"
+   ]
+  },
   {
    "source": "TED",
    "id": "ted-870807-2026",
@@ -219,6 +273,212 @@
    "url": "https://ted.europa.eu/ru/notice/-/detail/874259-2026",
    "matched": [
     "CPV событий"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-531119",
+   "number": "26110012531119",
+   "title": "“Yangi 2027-yil bayram tadbirlarini taşkil etiş” 3.7",
+   "customer": "Тошкент шахар Маданият бош бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 27000000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/531119",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-531116",
+   "number": "26110012531116",
+   "title": "“Yangi 2027-yil bayram tadbirlarini taşkil etiş”/3.3",
+   "customer": "Тошкент шахар Маданият бош бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 33000000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/531116",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-531002",
+   "number": "26110012531002",
+   "title": "“Yangi 2027-yil bayram tadbirlarini taşkil etiş” /3.5",
+   "customer": "Тошкент шахар Маданият бош бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 55000000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/531002",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-530908",
+   "number": "26110012530908",
+   "title": "“Yangi 2027-yil bayram tadbirlarini taşkil etiş” /3.2",
+   "customer": "Тошкент шахар Маданият бош бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 90000000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/530908",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-530894",
+   "number": "26110012530894",
+   "title": "“Yangi 2027-yil bayram tadbirlarini taşkil etiş”/3.1",
+   "customer": "Тошкент шахар Маданият бош бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 427040000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/530894",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-530880",
+   "number": "26110012530880",
+   "title": "“Yangi 2027-yil bayram tadbirlarini taşkil etiş” ",
+   "customer": "Тошкент шахар Маданият бош бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 1838050000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/530880",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-531091",
+   "number": "26120012531091",
+   "title": "Qoraqalpogʻiston Respublikasi Bojxona boshqarmasining muzey-koʻrgazma xonasini tashkil etish, badiiy-dekorativ bezash hamda multimedia jihozlari bilan taʼminlash",
+   "customer": "QORAQALPOG`ISTON RESPUBLIKASI BOJXONA BOSHQARMASI",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 434773300.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Қорақалпоғистон Республикаси, Нукус шаҳри",
+   "url": "https://etender.uzex.uz/lot/531091",
+   "matched": [
+    "ko.rgazma"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-531291",
+   "number": "26110012531291",
+   "title": "Халқ депутатлари Сариосиё тумани Кенгашининг 2026-йил 30-ноябрдаги VII-20-78-8-116-K/26 -сон қарорига ас-ан туман ИИБ байрамига совгалар сотиб олиш учун",
+   "customer": "Сариосиё туман хокимияти",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 103950000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Сурхандарё вилояти, Сариосиё тумани",
+   "url": "https://etender.uzex.uz/lot/531291",
+   "matched": [
+    "байрам"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-531269",
+   "number": "26110012531269",
+   "title": "“Yangi 2027-yil bayram tadbirlarini taşkil etiş” /3.4",
+   "customer": "Тошкент шахар Маданият бош бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 110960000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/531269",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-531266",
+   "number": "26110012531266",
+   "title": "“Yangi 2027-yil bayram tadbirlarini taşkil etiş” /3.6",
+   "customer": "Тошкент шахар Маданият бош бошкармаси",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 44000000.0,
+   "currency": "UZS",
+   "published": "2026-12-16",
+   "deadline": "2026-12-23",
+   "region": "Юнусобод тумани",
+   "url": "https://etender.uzex.uz/lot/531266",
+   "matched": [
+    "tadbir",
+    "bayram"
+   ]
+  },
+  {
+   "source": "DevelopmentAid",
+   "id": "dvaid-1853237",
+   "number": "1853237",
+   "title": "provision of event management services to unicef and other un agencies in tajikistan",
+   "customer": null,
+   "procedure": "Тендер донора",
+   "status": null,
+   "price": null,
+   "currency": null,
+   "published": "2026-12-16",
+   "deadline": null,
+   "region": "tajik",
+   "url": "https://www.developmentaid.org/tenders/view/1853237/provision-of-event-management-services-to-unicef-and-other-un-agencies-in-tajikistan",
+   "matched": [
+    "\\bevent"
    ]
   },
   {
