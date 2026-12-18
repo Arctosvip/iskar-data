@@ -1,10 +1,244 @@
 {
- "generated_at": "2026-12-17T13:53:30.227431+03:00",
+ "generated_at": "2026-12-18T13:27:54.170496+03:00",
  "window_days": 4,
- "date_from": "2026-12-13",
- "date_to": "2026-12-17",
- "count": 90,
+ "date_from": "2026-12-14",
+ "date_to": "2026-12-18",
+ "count": 103,
  "items": [
+  {
+   "source": "TED",
+   "id": "ted-880977-2026",
+   "number": "880977-2026",
+   "title": "Mission d'accompagnement, de valorisation et de commercialisation d'un bien immobilier par courtage aux enchères en ligne",
+   "customer": "CPAM DE LA SOMME",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 188000.0,
+   "currency": "EUR",
+   "published": "2026-12-18",
+   "deadline": "2027-01-28",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/880977-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-881462-2026",
+   "number": "881462-2026",
+   "title": "Rahmenvertrag Abschlussfeier 2027/2028 - TUM CIT",
+   "customer": "Technische Universität München - TUM School of Computation, Information and Technology",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-18",
+   "deadline": "2027-01-18",
+   "region": "DEU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/881462-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-881561-2026",
+   "number": "881561-2026",
+   "title": "Kompleksowa obsługa techniczna i promocja marki podczas konferencji, sympozjów, targów, kongresów i projektów sponsorskich",
+   "customer": "TAURON Polska Energia S.A.",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-18",
+   "deadline": "2027-01-22",
+   "region": "POL, POL, POL, POL, POL, POL, POL, POL, POL, POL, POL, POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/881561-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-881880-2026",
+   "number": "881880-2026",
+   "title": "RV \"Kompetenzzentrum für Soziales Unternehmertum in Brandenburg\" sowie Umsetzung des Wettbewerbs \"Brandenburg Wirkt - Sozialunternehmen des Jahres 2027\"",
+   "customer": "Ministerium für Arbeit, Soziales, Gesundheit und gesellschaftlichen Zusammenhalt des Landes Brandenburg",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 411000.0,
+   "currency": "EUR",
+   "published": "2026-12-18",
+   "deadline": "2027-01-13",
+   "region": "DEU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/881880-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-881940-2026",
+   "number": "881940-2026",
+   "title": "Framework agreement for stand construction global",
+   "customer": "VZW Vlaams Centrum voor Agro- en Visserijmarketing",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 2414160.0,
+   "currency": "EUR",
+   "published": "2026-12-18",
+   "deadline": "2027-01-22",
+   "region": "BEL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/881940-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-882725-2026",
+   "number": "882725-2026",
+   "title": "European network of legal experts in gender equality, disability and non-discrimination",
+   "customer": "European Commission, DG JUST - Justice and Consumers",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-18",
+   "deadline": "2027-01-22",
+   "region": "BEL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/882725-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-882887-2026",
+   "number": "882887-2026",
+   "title": "Accord cadre pour des prestations d'organisation d'événements du Département des Bouches du Rhône.",
+   "customer": "Conseil Départemental des Bouches du Rhône",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-18",
+   "deadline": "2027-01-13",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/882887-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-882901-2026",
+   "number": "882901-2026",
+   "title": "Aufstellen, Vorhalten und Abbau von Zaun- und Absperrelementen zum Rudolstadt-Festival 2027 und 2028",
+   "customer": "Stadtverwaltung Rudolstadt",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-18",
+   "deadline": "2027-01-25",
+   "region": "DEU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/882901-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-883078-2026",
+   "number": "883078-2026",
+   "title": "Procedura aperta per l’affidamento del servizio per l’emissione e la vendita di titoli di accesso alle edizioni 2028, 2029 e 2030 del Gran Premio di Formula 1 presso l’Autodromo di Monza di importo su",
+   "customer": "ACI - Automobile Club d'Italia",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 10499222.2,
+   "currency": "EUR",
+   "published": "2026-12-18",
+   "deadline": "2027-01-27",
+   "region": "ITA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/883078-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-883491-2026",
+   "number": "883491-2026",
+   "title": "Servicii Organizare Evenimente Locale de Informare și Conștientizare GT (Acțiuni de ÎNROLARE GT și Mobilizare către SCREENING) în cadrul proiectului „Programul Național de Screening pentru Cancerul de Sân: Depistarea Activă, Responsabilitate, Informație și Acces – DARIA”",
+   "customer": "FUNDATIA RENASTEREA PENTRU EDUCATIE, SANATATE SI CULTURA",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": 7700000.0,
+   "currency": "RON",
+   "published": "2026-12-18",
+   "deadline": "2027-01-08",
+   "region": "ROU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/883491-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-883544-2026",
+   "number": "883544-2026",
+   "title": "Διακήρυξη 03/2026",
+   "customer": "ΥΠΟΥΡΓΕΙΟ ΚΟΙΝΩΝΙΚΗΣ ΣΥΝΟΧΗΣ ΚΑΙ ΟΙΚΟΓΕΝΕΙΑΣ",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 300000.0,
+   "currency": "EUR",
+   "published": "2026-12-18",
+   "deadline": "2027-01-29",
+   "region": "GRC",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/883544-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-884142-2026",
+   "number": "884142-2026",
+   "title": "Kompleksowa organizacja stoiska wystawienniczego wraz z organizacją wyjazdu przedstawicieli Zamawiającego na targi Hannover Messe w Hanowerze (Niemcy) w dniach 5-8 kwietnia 2027 r.",
+   "customer": "Województwo Śląskie",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-18",
+   "deadline": "2027-01-18",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/884142-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-884741-2026",
+   "number": "884741-2026",
+   "title": "Usluge osmišljavanja i provedbe kulturno-umjetničkih radionica u sklopu projekta Inkluzivna kazališna bajka",
+   "customer": "GRAD SLAVONSKI BROD",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 32000.0,
+   "currency": "EUR",
+   "published": "2026-12-18",
+   "deadline": "2026-12-28",
+   "region": "HRV, HRV",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/884741-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
   {
    "source": "Bidzaar",
    "id": "bdzr-409-903",
