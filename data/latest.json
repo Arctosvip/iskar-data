@@ -1,10 +1,280 @@
 {
- "generated_at": "2026-12-23T14:21:54.994359+03:00",
+ "generated_at": "2026-12-24T14:21:50.138127+03:00",
  "window_days": 4,
- "date_from": "2026-12-19",
- "date_to": "2026-12-23",
- "count": 39,
+ "date_from": "2026-12-20",
+ "date_to": "2026-12-24",
+ "count": 54,
  "items": [
+  {
+   "source": "TED",
+   "id": "ted-899711-2026",
+   "number": "899711-2026",
+   "title": "Hotel room rental, meeting room rental, audiovisual support and catering for the ACACES summer schools",
+   "customer": "Universiteit Gent",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-24",
+   "deadline": "2027-01-27",
+   "region": "BEL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/899711-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-900097-2026",
+   "number": "900097-2026",
+   "title": "Establecimiento de sistema dinámico de adquisición de servicios de uso corriente para El Excmo. Ayuntamiento de Santa Cruz de Tenerife y sus Entes Dependientes",
+   "customer": "Junta de Gobierno del Ayuntamiento de Santa Cruz de Tenerife",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": 71450000.0,
+   "currency": "EUR",
+   "published": "2026-12-24",
+   "deadline": null,
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/900097-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-900631-2026",
+   "number": "900631-2026",
+   "title": "Actions de prévention et de gestion de proximité des biodéchets",
+   "customer": "GRENOBLE ALPES METROPOLE",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 480000.0,
+   "currency": "EUR",
+   "published": "2026-12-24",
+   "deadline": "2027-01-26",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/900631-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-900807-2026",
+   "number": "900807-2026",
+   "title": "Système d'acquisition dynamique relatif aux services événementiels de la Ville de Sannois",
+   "customer": "Ville de Sannois",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 1670000.0,
+   "currency": "EUR",
+   "published": "2026-12-24",
+   "deadline": null,
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/900807-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-901290-2026",
+   "number": "901290-2026",
+   "title": "Kompleksowa obsługa kampanii edukacyjno-informacyjnej promującej nabory na ławników sądów powszechnych w 2027 r.",
+   "customer": "Ministerstwo Sprawiedliwości",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-24",
+   "deadline": "2027-01-07",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/901290-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-901595-2026",
+   "number": "901595-2026",
+   "title": "Rahmenvereinbarung Medientechnik",
+   "customer": "Österreichische Akademie der Wissenschaften",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-24",
+   "deadline": null,
+   "region": "AUT",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/901595-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-902026-2026",
+   "number": "902026-2026",
+   "title": "Public Tender „Strategy Consulting for the Hamburg Sustainability Conference“",
+   "customer": "Hamburg Sustainability Conference gGmbH",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-24",
+   "deadline": "2027-01-22",
+   "region": "DEU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/902026-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-902032-2026",
+   "number": "902032-2026",
+   "title": "Contratación de OPC (organizador profesional de congresos) para la organización del 14.º Congreso Mundial de Educación Ambiental WEEC 2028.",
+   "customer": "Gobierno Vasco - Industria, Transición Energética y Sostenibilidad",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-24",
+   "deadline": "2027-01-28",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/902032-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-902413-2026",
+   "number": "902413-2026",
+   "title": "Procedura aperta per l'affidamento del servizio di noleggio, trasporto, installazione, allestimento, assistenza, manutenzione, smontaggio e ripristino di un palco temporaneo coperto, due tribune e strutture accessorie presso la cavea dell'Auditorium Parco della Musica Ennio Morricone - Roma Summer Fest 2027-2029",
+   "customer": "Fondazione Musica per Roma",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 1578000.0,
+   "currency": "EUR",
+   "published": "2026-12-24",
+   "deadline": "2027-01-29",
+   "region": "ITA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/902413-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-902745-2026",
+   "number": "902745-2026",
+   "title": "Ampliación del servicio de promoción turística, cultural y de la actividad económica en el área de influencia del Aeropuerto de Zaragoza",
+   "customer": "Promoción de Actividades Aeroportuarias, S.L.U.",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 2934360.0,
+   "currency": "EUR",
+   "published": "2026-12-24",
+   "deadline": "2027-01-08",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/902745-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-902807-2026",
+   "number": "902807-2026",
+   "title": "OPERATION AND EVENT MANAGEMENT SERVICES FOR THE ITALIAN PARTICIPATION IN GREEN×EXPO 2027 YOKOHAMA",
+   "customer": "ICE AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 2213819.28,
+   "currency": "EUR",
+   "published": "2026-12-24",
+   "deadline": "2027-02-01",
+   "region": "ITA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/902807-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-903015-2026",
+   "number": "903015-2026",
+   "title": "„Achizitionarea serviciilor de informare și publicitate pentru proiectul „Amenajarea unei zone de agrement și ecoturism pe dealurile Gușteriței”, cod SMIS: 335292",
+   "customer": "Municipiul Sibiu",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 210000.0,
+   "currency": "RON",
+   "published": "2026-12-24",
+   "deadline": "2027-02-08",
+   "region": "ROU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/903015-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-903297-2026",
+   "number": "903297-2026",
+   "title": "VINHOS VERDES PROMOTION PROGRAMME IN THIRD COUNTRIES 2027",
+   "customer": "Comissão de Viticultura da Região dos Vinhos Verdes",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 765250.0,
+   "currency": "EUR",
+   "published": "2026-12-24",
+   "deadline": "2027-01-24",
+   "region": "PRT",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/903297-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-412-134",
+   "number": "412-134",
+   "title": "Конференция для ИТ поставщиков Lenta Tech Partner Day 2027",
+   "customer": "ЛЕНТА",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-23",
+   "deadline": "2027-01-15",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2a48a-2a63-721e-8dda-9e7e89b40d22",
+   "matched": [
+    "конференци(?!-?зал)"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-412-034",
+   "number": "412-034",
+   "title": "BUY-98344 Спецпроект в странах СНГ",
+   "customer": "OZON",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-23",
+   "deadline": "2027-01-18",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2a2e3-b017-7ea6-b7b4-d34661f4ec32",
+   "matched": [
+    "спецпроект"
+   ]
+  },
   {
    "source": "Bidzaar",
    "id": "bdzr-411-917",
