@@ -1,10 +1,82 @@
 {
- "generated_at": "2026-12-24T14:21:50.138127+03:00",
+ "generated_at": "2026-12-25T14:26:57.537093+03:00",
  "window_days": 4,
- "date_from": "2026-12-20",
- "date_to": "2026-12-24",
- "count": 54,
+ "date_from": "2026-12-21",
+ "date_to": "2026-12-25",
+ "count": 58,
  "items": [
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-412-670",
+   "number": "412-670",
+   "title": "Обследование и метрологический аудит измерительных контуров производственного учета семян, масла, шрота, лузги и сопутствующих потоков на площадках АМЭЗ, РАБ, САПП, СМЭЗ и УМЭЗ, включая оценку фактической погрешности существующих измерительных контуров и разработку мероприятий по ее снижению до уровня, обеспечивающего небаланс производства не более 0,3 %.",
+   "customer": "ГРУППА КОМПАНИЙ РУСАГРО",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-25",
+   "deadline": "2027-01-12",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2aca9-1c96-73c0-a2c7-936a28dc6242",
+   "matched": [
+    "(организац|проведени|подготовк|реализац|сопровождени|разработк)\\w*\\W+(\\w+\\W+){0,6}?мероприят"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-412-593",
+   "number": "412-593",
+   "title": "Аренда ДГУ для проведения масштабного мероприятия.",
+   "customer": "ООО \"ЭТАЖИ\"",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-25",
+   "deadline": "2027-01-14",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2ac19-9e7e-7eb4-9751-3dae582299a2",
+   "matched": [
+    "(организац|проведени|подготовк|реализац|сопровождени|разработк)\\w*\\W+(\\w+\\W+){0,6}?мероприят"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-412-648",
+   "number": "412-648",
+   "title": "Дилерская онлайн-конференция TENET",
+   "customer": "ТЕНЕТ РУС",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-25",
+   "deadline": "2026-12-30",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2ac7a-1ccb-7100-969c-a334af844a53",
+   "matched": [
+    "конференци(?!-?зал)"
+   ]
+  },
+  {
+   "source": "etender.uzex.uz",
+   "id": "uz-530770",
+   "number": "26120012530770",
+   "title": "Yirtqich ovchi qushlardan foydalangan holda ornitofaunani qo‘rqitib haydash bo‘yicha kompleks ornitologik tadbirlarni amalga oshirish xizmatini xarid qilish uchun TEXNIK TOPSHIRIQ",
+   "customer": "ISLOM KARIMOV NOMIDAGI TOSHKENT XALQARO AEROPOTI MChJ",
+   "procedure": "Тендер",
+   "status": "Приём заявок",
+   "price": 785000000.0,
+   "currency": "UZS",
+   "published": "2026-12-25",
+   "deadline": "2027-01-05",
+   "region": "Сирғали тумани",
+   "url": "https://etender.uzex.uz/lot/530770",
+   "matched": [
+    "tadbir"
+   ]
+  },
   {
    "source": "TED",
    "id": "ted-899711-2026",
