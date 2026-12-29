@@ -1,10 +1,136 @@
 {
- "generated_at": "2026-12-28T15:57:00.479068+03:00",
+ "generated_at": "2026-12-29T15:19:04.017165+03:00",
  "window_days": 4,
- "date_from": "2026-12-24",
- "date_to": "2026-12-28",
- "count": 29,
+ "date_from": "2026-12-25",
+ "date_to": "2026-12-29",
+ "count": 23,
  "items": [
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-413-147",
+   "number": "413-147",
+   "title": "Закупка IPhone 18 Pro для награждения победителей мотивационной программы",
+   "customer": "ТЕНЕТ РУС",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-29",
+   "deadline": "2027-01-13",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2c0c5-64aa-70de-9c1b-65d5fa7eff42",
+   "matched": [
+    "\\bнаграждени"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-905355-2026",
+   "number": "905355-2026",
+   "title": "Lieferung von Verbrauchsmaterialien zum Rudolstadt-Festival 2027 und 2028",
+   "customer": "Stadtverwaltung Rudolstadt",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-29",
+   "deadline": "2027-01-29",
+   "region": "DEU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/905355-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-905618-2026",
+   "number": "905618-2026",
+   "title": "Fäkalien- und Abwasserentsorgung zum Rudolstadt-Festival 2027 und 2028",
+   "customer": "Stadtverwaltung Rudolstadt",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-29",
+   "deadline": "2027-01-29",
+   "region": "DEU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/905618-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-905704-2026",
+   "number": "905704-2026",
+   "title": "Usługa hotelarsko-gastronomiczna podczas Forum Analityków Włączania Społecznego i Konferencji lokalno-regionalnej w ramach projektu „Włączamy Pomorskie!”",
+   "customer": "Województwo Pomorskie",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 284853.35,
+   "currency": "PLN",
+   "published": "2026-12-29",
+   "deadline": "2027-01-25",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/905704-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-905865-2026",
+   "number": "905865-2026",
+   "title": "ORGANISATION DE LA PROGRAMMATION CULTURELLE DE LA VILLE DE SAINT-PAUL-TROIS-CHATEAUX",
+   "customer": "Ville de Saint-Paul-Trois-Châteaux",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 800000.0,
+   "currency": "EUR",
+   "published": "2026-12-29",
+   "deadline": "2027-01-21",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/905865-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-907223-2026",
+   "number": "907223-2026",
+   "title": "Świadczenie usług w zakresie organizacji wydarzeń",
+   "customer": "Naukowa i Akademicka Sieć Komputerowa - Państwowy Instytut Badawczy",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-29",
+   "deadline": "2027-01-18",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/907223-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-907235-2026",
+   "number": "907235-2026",
+   "title": "Operas \"Sun & Sea” tehniskās producēšanas pakalpojumi",
+   "customer": "\"Nodibinājums Liepāja 2027\"",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-29",
+   "deadline": "2027-01-11",
+   "region": "LVA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/907235-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
   {
    "source": "TED",
    "id": "ted-903977-2026",
@@ -292,240 +418,6 @@
    "url": "https://etender.uzex.uz/lot/530770",
    "matched": [
     "tadbir"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-899711-2026",
-   "number": "899711-2026",
-   "title": "Hotel room rental, meeting room rental, audiovisual support and catering for the ACACES summer schools",
-   "customer": "Universiteit Gent",
-   "procedure": "cn-social",
-   "status": "Приём заявок",
-   "price": null,
-   "currency": null,
-   "published": "2026-12-24",
-   "deadline": "2027-01-27",
-   "region": "BEL",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/899711-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-900097-2026",
-   "number": "900097-2026",
-   "title": "Establecimiento de sistema dinámico de adquisición de servicios de uso corriente para El Excmo. Ayuntamiento de Santa Cruz de Tenerife y sus Entes Dependientes",
-   "customer": "Junta de Gobierno del Ayuntamiento de Santa Cruz de Tenerife",
-   "procedure": "cn-social",
-   "status": "Приём заявок",
-   "price": 71450000.0,
-   "currency": "EUR",
-   "published": "2026-12-24",
-   "deadline": null,
-   "region": "ESP",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/900097-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-900631-2026",
-   "number": "900631-2026",
-   "title": "Actions de prévention et de gestion de proximité des biodéchets",
-   "customer": "GRENOBLE ALPES METROPOLE",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": 480000.0,
-   "currency": "EUR",
-   "published": "2026-12-24",
-   "deadline": "2027-01-26",
-   "region": "FRA",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/900631-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-900807-2026",
-   "number": "900807-2026",
-   "title": "Système d'acquisition dynamique relatif aux services événementiels de la Ville de Sannois",
-   "customer": "Ville de Sannois",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": 1670000.0,
-   "currency": "EUR",
-   "published": "2026-12-24",
-   "deadline": null,
-   "region": "FRA",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/900807-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-901290-2026",
-   "number": "901290-2026",
-   "title": "Kompleksowa obsługa kampanii edukacyjno-informacyjnej promującej nabory na ławników sądów powszechnych w 2027 r.",
-   "customer": "Ministerstwo Sprawiedliwości",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": null,
-   "currency": null,
-   "published": "2026-12-24",
-   "deadline": "2027-01-07",
-   "region": "POL",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/901290-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-901595-2026",
-   "number": "901595-2026",
-   "title": "Rahmenvereinbarung Medientechnik",
-   "customer": "Österreichische Akademie der Wissenschaften",
-   "procedure": "cn-social",
-   "status": "Приём заявок",
-   "price": null,
-   "currency": null,
-   "published": "2026-12-24",
-   "deadline": null,
-   "region": "AUT",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/901595-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-902026-2026",
-   "number": "902026-2026",
-   "title": "Public Tender „Strategy Consulting for the Hamburg Sustainability Conference“",
-   "customer": "Hamburg Sustainability Conference gGmbH",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": null,
-   "currency": null,
-   "published": "2026-12-24",
-   "deadline": "2027-01-22",
-   "region": "DEU",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/902026-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-902032-2026",
-   "number": "902032-2026",
-   "title": "Contratación de OPC (organizador profesional de congresos) para la organización del 14.º Congreso Mundial de Educación Ambiental WEEC 2028.",
-   "customer": "Gobierno Vasco - Industria, Transición Energética y Sostenibilidad",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": null,
-   "currency": null,
-   "published": "2026-12-24",
-   "deadline": "2027-01-28",
-   "region": "ESP",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/902032-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-902413-2026",
-   "number": "902413-2026",
-   "title": "Procedura aperta per l'affidamento del servizio di noleggio, trasporto, installazione, allestimento, assistenza, manutenzione, smontaggio e ripristino di un palco temporaneo coperto, due tribune e strutture accessorie presso la cavea dell'Auditorium Parco della Musica Ennio Morricone - Roma Summer Fest 2027-2029",
-   "customer": "Fondazione Musica per Roma",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": 1578000.0,
-   "currency": "EUR",
-   "published": "2026-12-24",
-   "deadline": "2027-01-29",
-   "region": "ITA",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/902413-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-902745-2026",
-   "number": "902745-2026",
-   "title": "Ampliación del servicio de promoción turística, cultural y de la actividad económica en el área de influencia del Aeropuerto de Zaragoza",
-   "customer": "Promoción de Actividades Aeroportuarias, S.L.U.",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": 2934360.0,
-   "currency": "EUR",
-   "published": "2026-12-24",
-   "deadline": "2027-01-08",
-   "region": "ESP",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/902745-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-902807-2026",
-   "number": "902807-2026",
-   "title": "OPERATION AND EVENT MANAGEMENT SERVICES FOR THE ITALIAN PARTICIPATION IN GREEN×EXPO 2027 YOKOHAMA",
-   "customer": "ICE AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": 2213819.28,
-   "currency": "EUR",
-   "published": "2026-12-24",
-   "deadline": "2027-02-01",
-   "region": "ITA",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/902807-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-903015-2026",
-   "number": "903015-2026",
-   "title": "„Achizitionarea serviciilor de informare și publicitate pentru proiectul „Amenajarea unei zone de agrement și ecoturism pe dealurile Gușteriței”, cod SMIS: 335292",
-   "customer": "Municipiul Sibiu",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": 210000.0,
-   "currency": "RON",
-   "published": "2026-12-24",
-   "deadline": "2027-02-08",
-   "region": "ROU",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/903015-2026",
-   "matched": [
-    "CPV событий"
-   ]
-  },
-  {
-   "source": "TED",
-   "id": "ted-903297-2026",
-   "number": "903297-2026",
-   "title": "VINHOS VERDES PROMOTION PROGRAMME IN THIRD COUNTRIES 2027",
-   "customer": "Comissão de Viticultura da Região dos Vinhos Verdes",
-   "procedure": "cn-standard",
-   "status": "Приём заявок",
-   "price": 765250.0,
-   "currency": "EUR",
-   "published": "2026-12-24",
-   "deadline": "2027-01-24",
-   "region": "PRT",
-   "url": "https://ted.europa.eu/ru/notice/-/detail/903297-2026",
-   "matched": [
-    "CPV событий"
    ]
   }
  ]
