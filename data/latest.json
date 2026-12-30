@@ -1,10 +1,154 @@
 {
- "generated_at": "2026-12-29T15:19:04.017165+03:00",
+ "generated_at": "2026-12-30T14:45:12.962907+03:00",
  "window_days": 4,
- "date_from": "2026-12-25",
- "date_to": "2026-12-29",
- "count": 23,
+ "date_from": "2026-12-26",
+ "date_to": "2026-12-30",
+ "count": 27,
  "items": [
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-413-453",
+   "number": "413-453",
+   "title": "Услуги по организации и проведению общественно-значимых мероприятий в г.Тюмени и Тюменской области",
+   "customer": "АНО ЦЕНТР ИНФОРМАЦИОННЫХ ПРОЕКТОВ",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-30",
+   "deadline": null,
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2c600-0946-7fb7-91d3-0cb7b5b0ced3",
+   "matched": [
+    "(организац|проведени|подготовк|реализац|сопровождени|разработк)\\w*\\W+(\\w+\\W+){0,6}?мероприят"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-908085-2026",
+   "number": "908085-2026",
+   "title": "Wykonanie wystawy stałej w nowym budynku Muzeum Wojska w Białymstoku",
+   "customer": "MUZEUM WOJSKA W BIAŁYMSTOKU",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-30",
+   "deadline": "2027-02-05",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/908085-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-908678-2026",
+   "number": "908678-2026",
+   "title": "Usługa kompleksowej zabudowy i wyposażenia stoiska przeznaczonego dla przedsiębiorców z regionu świętokrzyskiego na Targach Hannover Messe 2027 w dniach 5-8 kwietnia 2027 roku w Hannover (Niemcy)",
+   "customer": "Województwo Świętokrzyskie - Urząd Marszałkowski Województwa Świętokrzyskiego w Kielcach",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-30",
+   "deadline": "2027-02-01",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/908678-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-909002-2026",
+   "number": "909002-2026",
+   "title": "Zaprojektowanie i wykonanie wystawy stałej w Poniatówce wraz z doposażeniem budynku.",
+   "customer": "Urząd Miasta i Gminy Piaseczno",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-30",
+   "deadline": "2027-02-02",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/909002-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-909155-2026",
+   "number": "909155-2026",
+   "title": "Świadczenie usługi polegającej na zapewnieniu sal szkoleniowych oraz cateringu podczas szkoleń realizowanych w ramach projektu „Science4Business – Nauka dla biznesu”",
+   "customer": "Narodowe Centrum Badań i Rozwoju",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 1894788.5,
+   "currency": "PLN",
+   "published": "2026-12-30",
+   "deadline": "2027-01-22",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/909155-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-910026-2026",
+   "number": "910026-2026",
+   "title": "Usługa udostępnienia Zamawiającemu przedpłaconych kont reklamowych, zakupu usług reklamowych oraz kompleksowej obsługi kampanii informacyjno-promocyjnych na potrzeby programu „What the FEJK” realizowanego przez EC1 Łódź – Miasto Kultury.",
+   "customer": "EC1 Łódź – Miasto Kultury w Łodzi",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 987531.9,
+   "currency": "PLN",
+   "published": "2026-12-30",
+   "deadline": "2027-02-04",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/910026-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-910326-2026",
+   "number": "910326-2026",
+   "title": "10035410-BPRA Zanzibar Business Registration System",
+   "customer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-30",
+   "deadline": "2027-01-07",
+   "region": "DEU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/910326-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-910392-2026",
+   "number": "910392-2026",
+   "title": "Usluga organizacije edukacija (najam dvorane i tehničke opreme, catering i osvježenje, smještaj) u sklopu projekta NE rodno utemeljenom nasilju",
+   "customer": "MINISTARSTVO RADA, MIROVINSKOGA SUSTAVA, OBITELJI I SOCIJALNE POLITIKE",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 577235.42,
+   "currency": "EUR",
+   "published": "2026-12-30",
+   "deadline": "2027-01-28",
+   "region": "HRV",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/910392-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
   {
    "source": "Bidzaar",
    "id": "bdzr-413-147",
@@ -346,78 +490,6 @@
    "matched": [
     "\\bforum\\b",
     "festival"
-   ]
-  },
-  {
-   "source": "Bidzaar",
-   "id": "bdzr-412-670",
-   "number": "412-670",
-   "title": "Обследование и метрологический аудит измерительных контуров производственного учета семян, масла, шрота, лузги и сопутствующих потоков на площадках АМЭЗ, РАБ, САПП, СМЭЗ и УМЭЗ, включая оценку фактической погрешности существующих измерительных контуров и разработку мероприятий по ее снижению до уровня, обеспечивающего небаланс производства не более 0,3 %.",
-   "customer": "ГРУППА КОМПАНИЙ РУСАГРО",
-   "procedure": "Приём предложений",
-   "status": "Приём предложений",
-   "price": null,
-   "currency": null,
-   "published": "2026-12-25",
-   "deadline": "2027-01-12",
-   "region": null,
-   "url": "https://bidzaar.com/app/process/light/01a2aca9-1c96-73c0-a2c7-936a28dc6242",
-   "matched": [
-    "(организац|проведени|подготовк|реализац|сопровождени|разработк)\\w*\\W+(\\w+\\W+){0,6}?мероприят"
-   ]
-  },
-  {
-   "source": "Bidzaar",
-   "id": "bdzr-412-593",
-   "number": "412-593",
-   "title": "Аренда ДГУ для проведения масштабного мероприятия.",
-   "customer": "ООО \"ЭТАЖИ\"",
-   "procedure": "Приём предложений",
-   "status": "Приём предложений",
-   "price": null,
-   "currency": null,
-   "published": "2026-12-25",
-   "deadline": "2027-01-14",
-   "region": null,
-   "url": "https://bidzaar.com/app/process/light/01a2ac19-9e7e-7eb4-9751-3dae582299a2",
-   "matched": [
-    "(организац|проведени|подготовк|реализац|сопровождени|разработк)\\w*\\W+(\\w+\\W+){0,6}?мероприят"
-   ]
-  },
-  {
-   "source": "Bidzaar",
-   "id": "bdzr-412-648",
-   "number": "412-648",
-   "title": "Дилерская онлайн-конференция TENET",
-   "customer": "ТЕНЕТ РУС",
-   "procedure": "Приём предложений",
-   "status": "Приём предложений",
-   "price": null,
-   "currency": null,
-   "published": "2026-12-25",
-   "deadline": "2026-12-30",
-   "region": null,
-   "url": "https://bidzaar.com/app/process/light/01a2ac7a-1ccb-7100-969c-a334af844a53",
-   "matched": [
-    "конференци(?!-?зал)"
-   ]
-  },
-  {
-   "source": "etender.uzex.uz",
-   "id": "uz-530770",
-   "number": "26120012530770",
-   "title": "Yirtqich ovchi qushlardan foydalangan holda ornitofaunani qo‘rqitib haydash bo‘yicha kompleks ornitologik tadbirlarni amalga oshirish xizmatini xarid qilish uchun TEXNIK TOPSHIRIQ",
-   "customer": "ISLOM KARIMOV NOMIDAGI TOSHKENT XALQARO AEROPOTI MChJ",
-   "procedure": "Тендер",
-   "status": "Приём заявок",
-   "price": 785000000.0,
-   "currency": "UZS",
-   "published": "2026-12-25",
-   "deadline": "2027-01-05",
-   "region": "Сирғали тумани",
-   "url": "https://etender.uzex.uz/lot/530770",
-   "matched": [
-    "tadbir"
    ]
   }
  ]
