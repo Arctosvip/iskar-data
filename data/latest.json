@@ -1,10 +1,136 @@
 {
- "generated_at": "2026-12-30T14:45:12.962907+03:00",
+ "generated_at": "2026-12-31T15:08:23.282968+03:00",
  "window_days": 4,
- "date_from": "2026-12-26",
- "date_to": "2026-12-30",
- "count": 27,
+ "date_from": "2026-12-27",
+ "date_to": "2026-12-31",
+ "count": 35,
  "items": [
+  {
+   "source": "TED",
+   "id": "ted-911143-2026",
+   "number": "911143-2026",
+   "title": "Informiranje i vidljivost projekta Stambeno zbrinjavanje na potpomognutim područjima.",
+   "customer": "MINISTARSTVO PROSTORNOGA UREĐENJA, GRADITELJSTVA I DRŽAVNE IMOVINE",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 203411.49,
+   "currency": "EUR",
+   "published": "2026-12-31",
+   "deadline": "2027-02-02",
+   "region": "HRV",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/911143-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-911210-2026",
+   "number": "911210-2026",
+   "title": "Servicios necesarios para la promoción, comunicación y difusión turística de la provincia de Cuenca",
+   "customer": "Presidencia de la Diputación Provincial de Cuenca",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 343850.0,
+   "currency": "EUR",
+   "published": "2026-12-31",
+   "deadline": "2027-01-29",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/911210-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-912052-2026",
+   "number": "912052-2026",
+   "title": "Elaborarea Planurilor de management pentru ariile naturale protejate ROSCI0075 (incluzand rezervatiile naturale 2.721. Padurea Crujana si 2.726. Fagetul Dragomirna), ROSCI0184 (incluzand rezervatia naturala 2.727. Padurea Zamostea-Lunca), ROSCI0328 (incluzand rez. naturale B8. Padurea Rososa si B9. Codrul Secular Loben), ROSCI0371, ROSCI0379, ROSCI0380, ROSCI0392, ROSPA0157” - Cod SMIS 2021+321179",
+   "customer": "AGENȚIA NAȚIONALĂ PENTRU MEDIU ȘI ARII PROTEJATE",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": 18071520.0,
+   "currency": "RON",
+   "published": "2026-12-31",
+   "deadline": "2027-01-15",
+   "region": "ROU",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/912052-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-912764-2026",
+   "number": "912764-2026",
+   "title": "Servicio de montaje, mantenimiento y desmontaje de la exposición Isabel Farnesio. Cinco veces reina, en la Galería de las Colecciones Reales Madrid",
+   "customer": "Consejo de Administración del Patrimonio Nacional",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-31",
+   "deadline": "2027-02-02",
+   "region": "ESP",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/912764-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-912879-2026",
+   "number": "912879-2026",
+   "title": "Prestations relatives à l'accueil des publics aux Champs Libres",
+   "customer": "Rennes Métropole",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-31",
+   "deadline": "2027-02-08",
+   "region": "FRA",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/912879-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-913070-2026",
+   "number": "913070-2026",
+   "title": "Kompleksowa kampania komunikacyjno-promocyjna jubileuszu 20-lecia oraz jubileuszowej 20. edycji Nagrody Literackiej Warszawy",
+   "customer": "Miasto Stołeczne Warszawa",
+   "procedure": "cn-standard",
+   "status": "Приём заявок",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-31",
+   "deadline": "2027-02-02",
+   "region": "POL",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/913070-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
+  {
+   "source": "TED",
+   "id": "ted-913247-2026",
+   "number": "913247-2026",
+   "title": "„Осигуряване на конферентни услуги и хотелски настанявания в България за нуждите на дирекция „Добро управление“",
+   "customer": "МИНИСТЕРСКИ СЪВЕТ",
+   "procedure": "cn-social",
+   "status": "Приём заявок",
+   "price": 61000.0,
+   "currency": "EUR",
+   "published": "2026-12-31",
+   "deadline": "2027-02-04",
+   "region": "BGR",
+   "url": "https://ted.europa.eu/ru/notice/-/detail/913247-2026",
+   "matched": [
+    "CPV событий"
+   ]
+  },
   {
    "source": "Bidzaar",
    "id": "bdzr-413-453",
@@ -165,6 +291,24 @@
    "url": "https://bidzaar.com/app/process/light/01a2c0c5-64aa-70de-9c1b-65d5fa7eff42",
    "matched": [
     "\\bнаграждени"
+   ]
+  },
+  {
+   "source": "Bidzaar",
+   "id": "bdzr-413-152",
+   "number": "413-152",
+   "title": "Техническая организация мероприятия «Шоу талантов 2027»",
+   "customer": "Сколковский институт науки и технологий",
+   "procedure": "Приём предложений",
+   "status": "Приём предложений",
+   "price": null,
+   "currency": null,
+   "published": "2026-12-29",
+   "deadline": "2027-01-15",
+   "region": null,
+   "url": "https://bidzaar.com/app/process/light/01a2c0cc-deb1-72f1-8c6b-819aed185b20",
+   "matched": [
+    "(организац|проведени|подготовк|реализац|сопровождени|разработк)\\w*\\W+(\\w+\\W+){0,6}?мероприят"
    ]
   },
   {
