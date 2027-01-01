@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T15:08:23.282968+03:00",
+ "generated_at": "2027-01-01T15:36:59.629145+03:00",
  "window_days": 4,
- "date_from": "2026-12-27",
- "date_to": "2026-12-31",
+ "date_from": "2026-12-28",
+ "date_to": "2027-01-01",
  "sources": [
   {
    "name": "ЕИС (zakupki.gov.ru) · публичный поиск",
@@ -15,10 +15,10 @@
   {
    "name": "Bidzaar · публичный фид каталога",
    "status": "ok",
-   "seen": 574,
+   "seen": 565,
    "passed": 3,
    "note": "",
-   "oldest_seen": "2026-12-27"
+   "oldest_seen": "2026-12-28"
   },
   {
    "name": "TED (Евросоюз) · открытый API",
@@ -29,10 +29,10 @@
   },
   {
    "name": "Таджикистан · eprocurement.gov.tj",
-   "status": "ok",
-   "seen": 25,
+   "status": "error",
+   "seen": 0,
    "passed": 0,
-   "note": ""
+   "note": "Сетевая ошибка: <urlopen error timed out>"
   },
   {
    "name": "Узбекистан · etender.uzex.uz",
